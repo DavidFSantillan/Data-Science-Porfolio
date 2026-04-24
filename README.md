@@ -137,11 +137,10 @@ streamlit run portfolio_app.py
 
 ## 📬 Contact
 
-> Replace this section with your own links
-
-- **LinkedIn**: [Your Profile](https://linkedin.com)
-- **GitHub**: [Your GitHub](https://github.com)
-- **Email**: your.email@example.com
+- **LinkedIn**: [David Santillan](https://www.linkedin.com/in/facundo-santillan-08501b175/)
+- **GitHub**: [DavidFSantillan](https://github.com/DavidFSantillan/)
+- **Kaggle**: [fdavidsantillan](https://www.kaggle.com/fdavidsantillan)
+- **Email**: santilland333@gmail.com
 
 ---
 
