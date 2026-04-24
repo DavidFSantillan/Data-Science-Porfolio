@@ -1,0 +1,54 @@
+# Core scientific computing
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+
+# Deep Learning — PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Deep Learning — TensorFlow / Keras
+# TensorFlow wheels are not available for all newest Python versions on Windows.
+# Keep these optional outside the supported range to avoid install failures.
+tensorflow>=2.12.0; python_version < "3.13"
+keras>=2.12.0; python_version < "3.13"
+
+# NLP & LangChain ecosystem
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-openai>=0.0.5
+openai>=1.0.0
+faiss-cpu>=1.7.4
+chromadb>=0.4.0
+tiktoken>=0.5.0
+
+# IBM watsonx (embeddings)
+ibm-watsonx-ai>=0.1.0
+
+# Jupyter
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+ipykernel>=6.0.0
+ipywidgets>=8.0.0
+
+# Machine learning utilities
+xgboost>=1.7.0
+lightgbm>=4.0.0
+shap>=0.42.0
+
+# Computer vision utilities
+Pillow>=9.5.0
+opencv-python>=4.8.0
+
+# Portfolio app
+streamlit
+
+# Experiment tracking & utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+requests>=2.31.0
